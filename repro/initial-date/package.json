@@ -1,0 +1,16 @@
+{
+  "name": "datetime-picker-repro",
+  "version": "1.0.0",
+  "private": true,
+  "description": "React-level regression checks for AntmJS/vantui#802",
+  "scripts": {
+    "test": "node check.cjs"
+  },
+  "dependencies": {
+    "classnames": "2.5.1",
+    "esbuild": "0.28.2",
+    "react": "18.3.1",
+    "react-test-renderer": "18.3.1",
+    "use-deep-compare-effect": "1.8.1"
+  }
+}
